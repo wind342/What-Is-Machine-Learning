@@ -2,7 +2,7 @@
 
 **Mian Wang** · Paper 25 of [Functional Reachability](https://github.com/wind342/functional-reachability-papers)
 
-[Read the paper (PDF)](What_Is_Machine_Learning.pdf) · [Download the evidence (ZIP)](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.0.0/What_Is_Machine_Learning_Evidence.zip) · [Browse the evidence](evidence/README.md) · [Checksums](SHA256SUMS.txt)
+[Read the paper (PDF)](What_Is_Machine_Learning.pdf) · [Download the evidence (ZIP)](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.0.1/What_Is_Machine_Learning_Evidence.zip) · [Browse the evidence](evidence/README.md) · [Checksums](SHA256SUMS.txt)
 
 > Machine learning is the process by which experience constrains the functions an architecture can realize and optimization changes which function the machine computes.
 
@@ -32,4 +32,4 @@ python -B evidence/verify.py
 
 The check runs on CPU. The [evidence guide](evidence/README.md) maps every figure to the records and gives separate instructions for retraining. The standalone evidence archive contains the same evidence folder and omits the manuscript.
 
-[Combined collection, pages 246–259](https://github.com/wind342/functional-reachability-papers/blob/b167785cd4e829078b96fdc5d767eed60aa757e6/Functional_Reachability_25_Papers.pdf) · [Reading edition at publication](https://github.com/wind342/functional-reachability-papers/blob/b167785cd4e829078b96fdc5d767eed60aa757e6/papers/25_What_Is_Machine_Learning.pdf)
+[Combined collection, pages 246–259](https://github.com/wind342/functional-reachability-papers/blob/b65b2ddb7c7358ccba9df865d4edbc3b75988293/Functional_Reachability_25_Papers.pdf) · [Paper in the collection](https://github.com/wind342/functional-reachability-papers/blob/b65b2ddb7c7358ccba9df865d4edbc3b75988293/papers/25_What_Is_Machine_Learning.pdf)
