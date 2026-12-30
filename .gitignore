@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 evidence/output/
 *.pt
+supplement/output/
