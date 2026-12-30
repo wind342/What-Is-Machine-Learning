@@ -1,0 +1,27 @@
+{
+  "n_functions": 2112,
+  "max_functions_if_forced": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    20,
+    20,
+    20,
+    20,
+    16
+  ],
+  "n_four": 480,
+  "n_none": 46080,
+  "n_pairs": 480,
+  "seed_fit": 102,
+  "starts": 128,
+  "budget": 2048,
+  "hashes": {
+    "before.csv": "920cb50f1faeef3ba19984cdababd6c0ed8fe5985d772ca84e76a010e696b3c2",
+    "pairs.npy": "8d42c4687282247112bbfe9231b6f8c9f037420d8065abfa3541ebb69fe215ec"
+  },
+  "engine": "00cfa364315b2eb9f17f4c6ebb1dd562299962b354735a4df58b1c4eb8645ce6"
+}

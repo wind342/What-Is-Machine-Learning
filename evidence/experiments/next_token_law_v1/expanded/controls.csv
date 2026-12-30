@@ -1,0 +1,9 @@
+language,suffix,exact_train,exact_held,tokens_held
+A,1,2,0,393104
+A,4,0,2,405154
+A,8,0,0,396326
+A,nearest,16384,0,687362
+B,1,2,0,393104
+B,4,0,2,405760
+B,8,2,0,395976
+B,nearest,16384,0,687362

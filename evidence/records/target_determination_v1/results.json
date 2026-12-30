@@ -1,0 +1,38 @@
+[
+  {
+    "arm": 0,
+    "runs": 61440,
+    "train_fit": 61440,
+    "min_fits": 128,
+    "distinct_functions": [
+      17,
+      20.0,
+      20
+    ],
+    "open_queries": 2880,
+    "open_both": 2880,
+    "all_open_split": 480,
+    "focus_both": 0,
+    "focus_total": 1920,
+    "focus_predictions": 245760,
+    "focus_correct_all_starts": 61440
+  },
+  {
+    "arm": 1,
+    "runs": 61440,
+    "train_fit": 61440,
+    "min_fits": 128,
+    "distinct_functions": [
+      16,
+      20.0,
+      20
+    ],
+    "open_queries": 4800,
+    "open_both": 4800,
+    "all_open_split": 480,
+    "focus_both": 1920,
+    "focus_total": 1920,
+    "focus_predictions": 245760,
+    "focus_correct_all_starts": null
+  }
+]

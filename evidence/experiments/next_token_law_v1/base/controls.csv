@@ -1,0 +1,13 @@
+language,suffix,exact_train,exact_held,tokens_held
+A,1,0,0,491488
+A,4,0,0,491492
+A,8,2,0,488984
+A,nearest,4096,0,821436
+B,1,0,0,491488
+B,4,0,0,491312
+B,8,2,0,501500
+B,nearest,4096,0,821436
+shuffled,1,0,0,491488
+shuffled,4,0,0,492112
+shuffled,8,0,2,491478
+shuffled,nearest,4096,0,492558

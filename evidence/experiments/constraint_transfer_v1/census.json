@@ -1,0 +1,68 @@
+{
+  "sign": {
+    "functions": 2112,
+    "assignments": 262144,
+    "six_with_twenty": [
+      46080,
+      0,
+      0,
+      0,
+      480,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eight_leaving_two": [
+      0,
+      0,
+      5760,
+      0,
+      331200,
+      0,
+      167040,
+      0,
+      0
+    ],
+    "feasible6": 512512
+  },
+  "pfh": {
+    "functions": 1568,
+    "assignments": 16384,
+    "six_with_twenty": [
+      3264,
+      2304,
+      3088,
+      960,
+      384,
+      384,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "eight_leaving_two": [
+      0,
+      63200,
+      169472,
+      256,
+      5760,
+      0,
+      9600,
+      128,
+      1248
+    ],
+    "feasible6": 474352
+  },
+  "cross": {
+    "common": 474352,
+    "both_same": 7168,
+    "both_opposite": 1696,
+    "sign_only": 7040,
+    "pfh_only": 1106176,
+    "both_open": 3621440
+  }
+}

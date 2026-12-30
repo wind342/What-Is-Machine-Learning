@@ -1,0 +1,163 @@
+{
+  "sign_sign20": {
+    "fits": 122880,
+    "runs": 122880,
+    "focus": 1920,
+    "split_fixed": 0,
+    "split_control": 1920,
+    "match4": 61440,
+    "of": 61440,
+    "match_bits": 245760
+  },
+  "sign_sign_switch": {
+    "fits": 21973,
+    "runs": 24672,
+    "paired_fits": 5974,
+    "pairs": 8224,
+    "flip5": 5974,
+    "directed5": 5974,
+    "flips": 29870,
+    "by_count": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      5974
+    ],
+    "groups_with_fitted_pair": 257,
+    "redundant_both": 257
+  },
+  "sign_conflict": {
+    "fits": 54263,
+    "runs": 54272,
+    "match_sign": 54263,
+    "match_pfh": 0,
+    "split": 0,
+    "covered": 1696
+  },
+  "sign_equal": {
+    "fits": 32768,
+    "runs": 32768,
+    "pfh_fixed": 1408,
+    "split_here": 1377,
+    "split_remaining": 8777
+  },
+  "pfh_pfh20": {
+    "fits": 98304,
+    "runs": 98304,
+    "focus": 1536,
+    "split_fixed": 0,
+    "split_control": 1485,
+    "match4": 49152,
+    "of": 49152,
+    "match_bits": 196608
+  },
+  "pfh_pfh_switch": {
+    "fits": 6419,
+    "runs": 12288,
+    "paired_fits": 946,
+    "pairs": 4096,
+    "flip5": 946,
+    "directed5": 946,
+    "flips": 4730,
+    "by_count": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      946
+    ],
+    "groups_with_fitted_pair": 122,
+    "redundant_both": 124
+  },
+  "pfh_conflict": {
+    "fits": 41357,
+    "runs": 54272,
+    "match_sign": 0,
+    "match_pfh": 41357,
+    "split": 0,
+    "covered": 1693
+  },
+  "pfh_equal": {
+    "fits": 32768,
+    "runs": 32768,
+    "pfh_fixed": 1408,
+    "split_here": 0,
+    "split_remaining": 7866
+  },
+  "reach_sign20": {
+    "fits": 15360,
+    "runs": 15360,
+    "focus": 1920,
+    "split_fixed": 0,
+    "split_control": 102,
+    "match4": 7680,
+    "of": 7680,
+    "match_bits": 30720
+  },
+  "reach_pfh20": {
+    "fits": 12288,
+    "runs": 12288,
+    "focus": 1536,
+    "split_fixed": 73,
+    "split_control": 177,
+    "match4": 5243,
+    "of": 6144,
+    "match_bits": 23675
+  },
+  "reach_sign_switch": {
+    "fits": 12279,
+    "runs": 12336,
+    "paired_fits": 4077,
+    "pairs": 4112,
+    "flip5": 6,
+    "directed5": 0,
+    "flips": 5405,
+    "by_count": [
+      908,
+      1558,
+      1093,
+      417,
+      95,
+      6
+    ],
+    "groups_with_fitted_pair": 257,
+    "redundant_both": 4
+  },
+  "reach_pfh_switch": {
+    "fits": 6121,
+    "runs": 6144,
+    "paired_fits": 2037,
+    "pairs": 2048,
+    "flip5": 4,
+    "directed5": 4,
+    "flips": 2839,
+    "by_count": [
+      648,
+      575,
+      354,
+      288,
+      168,
+      4
+    ],
+    "groups_with_fitted_pair": 128,
+    "redundant_both": 0
+  },
+  "reach_conflict": {
+    "fits": 2047,
+    "runs": 2048,
+    "match_sign": 277,
+    "match_pfh": 1770,
+    "split": 8,
+    "covered": 128
+  },
+  "reach_equal": {
+    "fits": 2048,
+    "runs": 2048,
+    "pfh_fixed": 191,
+    "split_here": 0,
+    "split_remaining": 187
+  }
+}

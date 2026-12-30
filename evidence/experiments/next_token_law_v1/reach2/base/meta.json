@@ -1,0 +1,33 @@
+{
+  "ring": [
+    8,
+    12,
+    5,
+    15,
+    13,
+    4,
+    1,
+    6,
+    11,
+    3,
+    14,
+    2,
+    9,
+    7,
+    10,
+    0
+  ],
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "steps": 5000,
+  "batch": 128,
+  "torch": "2.13.0+cu132",
+  "gpu": "NVIDIA GeForce RTX 4060 Ti",
+  "architecture": "reach2",
+  "width": 160,
+  "levels": 12,
+  "active_levels": 5
+}

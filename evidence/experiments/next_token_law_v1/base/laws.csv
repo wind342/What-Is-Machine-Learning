@@ -1,0 +1,10 @@
+seed,language,correct_functions,invalid_functions,exact_two_input_xors,complementary_pairs_equal
+101,A,8,0,8,18698
+101,B,9,0,9,32733
+101,shuffled,0,4,0,30
+202,A,10,0,10,32751
+202,B,15,0,15,32733
+202,shuffled,0,0,0,3894
+303,A,11,0,11,7917
+303,B,3,0,3,276
+303,shuffled,0,1,0,229

@@ -1,0 +1,8 @@
+stage,language,seeds,transformer_whole_domain_passes,transformer_train_exact_pct,transformer_held_exact_pct,transformer_common_exact_pct,reach2_whole_domain_passes,reach2_train_exact_pct,reach2_held_exact_pct,reach2_common_exact_pct
+base,A,3,0,47.379557,43.735894,43.75746,3,100.0,100.0,100.0
+base,B,3,0,66.682943,66.668837,66.669379,3,100.0,100.0,100.0
+base,shuffled,3,0,0.813802,0.0,0.0,0,91.984049,0.0,0.0
+expanded,A,3,0,1.387533,1.437717,1.437717,3,100.0,100.0,100.0
+expanded,B,3,2,66.743978,66.746012,66.746012,3,100.0,100.0,100.0
+continued,A,3,0,70.935059,70.608181,70.608181,3,100.0,100.0,100.0
+continued,B,3,2,72.937012,72.852241,72.852241,3,100.0,100.0,100.0
