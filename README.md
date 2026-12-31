@@ -36,6 +36,12 @@ Reach2 and a Transformer generated answers one symbol at a time. With 16,384 exa
 
 [Paper 19’s ordered operator applied to Table 1](supplement/README.md) predicted the direction of **99.36%** of 5,913,600 single-step changes in scores on unseen inputs. In one pair, both runs still fitted all nine observations after update 23, yet two of five unseen distinctions disappeared. The operator identified both before that update.
 
+## Follow-up · Can a path integral recover a single exception?
+
+Two 16-bit tasks differ in **one answer bit out of 1,048,576**. We integrated the internal responses of two Reach2 models and two Transformers. The recovered equations reproduced **all 4,194,304 decisions**. In complemented inputs, all four equations share 54 terms rotated across the output positions. Only the changed task needs one additional term.
+
+[Experiment and integration accuracy](supplement/rule30/README.md) · [Download the 1 KiB Python evaluator](supplement/rule30/Rule30_compact.zip) · [Frozen models](supplement/rule30/weights/)
+
 ## Check the results
 
 From a clone with Python 3.10 or newer and NumPy installed, run
@@ -43,9 +49,10 @@ From a clone with Python 3.10 or newer and NumPy installed, run
 ```sh
 python -B evidence/verify.py
 python -B supplement/verify.py
+python -B supplement/rule30/verify.py
 ```
 
-Both commands run on CPU. The first checks the manuscript evidence. The second scores the follow-up records in this repository. The [evidence guide](evidence/README.md) maps every figure to the records and gives separate instructions for retraining. The v1.0.1 ZIP contains the evidence folder only. The follow-up is available in the [current repository](https://github.com/wind342/What-Is-Machine-Learning/tree/paper/supplement).
+All three commands run on CPU. The first checks the manuscript evidence. The second checks the ordered operator. The third evaluates both Rule 30 equation formats on every input. The [evidence guide](evidence/README.md) maps every figure to the records and gives separate instructions for retraining. The v1.0.1 ZIP contains the evidence folder only. Both follow-ups are available in the [current repository](https://github.com/wind342/What-Is-Machine-Learning/tree/paper/supplement).
 
 ## Citation
 
