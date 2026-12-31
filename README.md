@@ -1,6 +1,8 @@
 # What Is Machine Learning?
 
-**Mian Wang** · Paper 25 of [Functional Reachability](https://github.com/wind342/functional-reachability-papers)
+**Mian Wang** · Paper 25 of [*What Is Machine Learning? From Functional Reachability to Scientific Discovery*](https://github.com/wind342/functional-reachability-papers)
+
+[Collection on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [Collection DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
 
 [Read the paper (PDF)](What_Is_Machine_Learning.pdf) · [Download the evidence (ZIP)](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.0.1/What_Is_Machine_Learning_Evidence.zip) · [Browse the evidence](evidence/README.md) · [Checksums](SHA256SUMS.txt) · [Cite](#citation)
 
@@ -52,16 +54,20 @@ Both commands run on CPU. The first checks the manuscript evidence. The second s
 [GitHub citation metadata](CITATION.cff) · [Reading edition v1.0.1](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/v1.0.1)
 
 ```bibtex
-@unpublished{wang2026what,
+@unpublished{wang2026what_paper25,
   author = {Wang, Mian},
   title  = {What Is Machine Learning?},
   year   = {2026},
-  note   = {Paper 25 of Functional Reachability, reading edition v1.0.1},
+  note   = {Standalone reading edition v1.0.1. Paper 25 of {What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
   url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/v1.0.1/What_Is_Machine_Learning.pdf}
 }
 ```
 
-[Combined collection, pages 246–259](https://github.com/wind342/functional-reachability-papers/blob/b65b2ddb7c7358ccba9df865d4edbc3b75988293/Functional_Reachability_25_Papers.pdf) · [Paper in the collection](https://github.com/wind342/functional-reachability-papers/blob/b65b2ddb7c7358ccba9df865d4edbc3b75988293/papers/25_What_Is_Machine_Learning.pdf)
+### Collected edition
+
+Mian Wang (2026). [*What Is Machine Learning? From Functional Reachability to Scientific Discovery*](https://zenodo.org/records/25833388). Zenodo, v3.0. [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388).
+
+[Paper 25 in the collection](https://github.com/wind342/functional-reachability-papers/blob/papers/papers/25_What_Is_Machine_Learning.pdf) spans pages 254–267 of the [combined PDF](https://github.com/wind342/functional-reachability-papers/blob/papers/Functional_Reachability_25_Papers.pdf). The author’s retrospective note follows on page 268.
 
 ## Licensing
 
