@@ -1,0 +1,550 @@
+{
+  "cases": {
+    "reach2_A": {
+      "gl12": {
+        "wrong_bits": 0,
+        "wrong_rows": 0,
+        "separators": 0,
+        "special_bit": 0,
+        "same_prefix": {
+          "max_abs": 2.1823940850895625,
+          "relative_l2": 0.02007014446920798,
+          "unequal_scores": 3145728
+        },
+        "whole_rollout": {
+          "max_abs": 2.1823940850895625,
+          "relative_l2": 0.02007014446920798,
+          "unequal_scores": 3145728
+        },
+        "terms": 1952,
+        "wrong_coefficients": 0
+      },
+      "layer": {
+        "wrong_bits": 0,
+        "wrong_rows": 0,
+        "separators": 0,
+        "special_bit": 0,
+        "same_prefix": {
+          "max_abs": 7.37188088351104e-14,
+          "relative_l2": 1.1430510731013107e-15,
+          "unequal_scores": 2923379
+        },
+        "whole_rollout": {
+          "max_abs": 7.37188088351104e-14,
+          "relative_l2": 1.1430510731013107e-15,
+          "unequal_scores": 2923379
+        },
+        "terms": 1952,
+        "wrong_coefficients": 0,
+        "standalone": {
+          "max_abs": 7.283063041541027e-14,
+          "relative_l2": 1.1806845006719492e-15,
+          "unequal_scores": 2947330
+        }
+      },
+      "compact": {
+        "source": "gl12",
+        "core": 54,
+        "extra": [],
+        "wrong_rows": 0
+      }
+    },
+    "reach2_B": {
+      "gl12": {
+        "wrong_bits": 0,
+        "wrong_rows": 0,
+        "separators": 0,
+        "special_bit": 1,
+        "same_prefix": {
+          "max_abs": 6.989958833500621,
+          "relative_l2": 0.029062318153947313,
+          "unequal_scores": 3145728
+        },
+        "whole_rollout": {
+          "max_abs": 6.989958833500621,
+          "relative_l2": 0.029062318153947313,
+          "unequal_scores": 3145728
+        },
+        "terms": 67244,
+        "wrong_coefficients": 0
+      },
+      "layer": {
+        "wrong_bits": 0,
+        "wrong_rows": 0,
+        "separators": 0,
+        "special_bit": 1,
+        "same_prefix": {
+          "max_abs": 1.2789769243681803e-13,
+          "relative_l2": 1.1700966727490955e-15,
+          "unequal_scores": 2871239
+        },
+        "whole_rollout": {
+          "max_abs": 1.2789769243681803e-13,
+          "relative_l2": 1.1700966727490955e-15,
+          "unequal_scores": 2871239
+        },
+        "terms": 67244,
+        "wrong_coefficients": 0,
+        "standalone": {
+          "max_abs": 1.2789769243681803e-13,
+          "relative_l2": 1.2048913177999826e-15,
+          "unequal_scores": 2910913
+        }
+      },
+      "compact": {
+        "source": "gl12",
+        "core": 54,
+        "extra": [
+          [
+            15,
+            65535
+          ]
+        ],
+        "wrong_rows": 0
+      }
+    },
+    "transformer_A": {
+      "gl12": {
+        "wrong_bits": 1766,
+        "wrong_rows": 1636,
+        "separators": 27,
+        "special_bit": 0,
+        "same_prefix": {
+          "max_abs": 30.080171654547996,
+          "relative_l2": 0.1780703686498735,
+          "unequal_scores": 3145728
+        },
+        "whole_rollout": {
+          "max_abs": 31.244724481205665,
+          "relative_l2": 0.17849562515401196,
+          "unequal_scores": 3145728
+        }
+      },
+      "layer": {
+        "wrong_bits": 0,
+        "wrong_rows": 0,
+        "separators": 0,
+        "special_bit": 0,
+        "same_prefix": {
+          "max_abs": 3.694822225952521e-13,
+          "relative_l2": 1.1989534542477504e-15,
+          "unequal_scores": 2942950
+        },
+        "whole_rollout": {
+          "max_abs": 3.694822225952521e-13,
+          "relative_l2": 1.1989534542477504e-15,
+          "unequal_scores": 2942950
+        },
+        "terms": 1952,
+        "wrong_coefficients": 0,
+        "standalone": {
+          "max_abs": 3.623767952376511e-13,
+          "relative_l2": 1.2265087325795116e-15,
+          "unequal_scores": 2953173
+        }
+      },
+      "gl48": {
+        "wrong_bits": 0,
+        "wrong_rows": 0,
+        "separators": 0,
+        "special_bit": 0,
+        "same_prefix": {
+          "max_abs": 7.912424835741815,
+          "relative_l2": 0.03997122958790242,
+          "unequal_scores": 3145728
+        },
+        "whole_rollout": {
+          "max_abs": 7.912424835741815,
+          "relative_l2": 0.03997122958790242,
+          "unequal_scores": 3145728
+        },
+        "terms": 1952,
+        "wrong_coefficients": 0
+      },
+      "compact": {
+        "source": "gl48",
+        "core": 54,
+        "extra": [],
+        "wrong_rows": 0
+      }
+    },
+    "transformer_B": {
+      "gl12": {
+        "wrong_bits": 6063,
+        "wrong_rows": 4631,
+        "separators": 2285,
+        "special_bit": 0,
+        "same_prefix": {
+          "max_abs": 57.09263378975309,
+          "relative_l2": 0.29059459531323256,
+          "unequal_scores": 3145728
+        },
+        "whole_rollout": {
+          "max_abs": 57.09263378975309,
+          "relative_l2": 0.29598281978557844,
+          "unequal_scores": 3145728
+        }
+      },
+      "layer": {
+        "wrong_bits": 0,
+        "wrong_rows": 0,
+        "separators": 0,
+        "special_bit": 1,
+        "same_prefix": {
+          "max_abs": 2.4513724383723456e-13,
+          "relative_l2": 1.3801160052375954e-15,
+          "unequal_scores": 2807956
+        },
+        "whole_rollout": {
+          "max_abs": 2.4513724383723456e-13,
+          "relative_l2": 1.3801160052375954e-15,
+          "unequal_scores": 2807956
+        },
+        "terms": 67244,
+        "wrong_coefficients": 0,
+        "standalone": {
+          "max_abs": 2.4158453015843406e-13,
+          "relative_l2": 1.4051084807962351e-15,
+          "unequal_scores": 2851109
+        }
+      },
+      "gl48": {
+        "wrong_bits": 0,
+        "wrong_rows": 0,
+        "separators": 0,
+        "special_bit": 1,
+        "same_prefix": {
+          "max_abs": 7.435597952527429,
+          "relative_l2": 0.051459884251995325,
+          "unequal_scores": 3145728
+        },
+        "whole_rollout": {
+          "max_abs": 7.435597952527429,
+          "relative_l2": 0.051459884251995325,
+          "unequal_scores": 3145728
+        },
+        "terms": 67244,
+        "wrong_coefficients": 0
+      },
+      "compact": {
+        "source": "gl48",
+        "core": 54,
+        "extra": [
+          [
+            15,
+            65535
+          ]
+        ],
+        "wrong_rows": 0
+      }
+    }
+  },
+  "diagnostic": {
+    "transformer_A": {
+      "ids": [
+        0,
+        46592,
+        48643,
+        785,
+        769,
+        33976,
+        39299,
+        58561,
+        46944,
+        24216,
+        23746,
+        56842,
+        21506,
+        39264,
+        31760,
+        2928,
+        23569,
+        50,
+        60610,
+        1153,
+        31770,
+        50370,
+        5644,
+        16385,
+        60931,
+        32771,
+        31766,
+        58720,
+        30800,
+        10114,
+        26352,
+        35425,
+        15873,
+        46076,
+        64261,
+        46144,
+        13249,
+        55152,
+        33336,
+        1800,
+        11779,
+        21953,
+        64538,
+        57095,
+        55647,
+        37908,
+        36024,
+        45119,
+        27073,
+        913,
+        36367,
+        10177,
+        39873,
+        32856,
+        7169,
+        42945,
+        19776,
+        48322,
+        10689,
+        4876,
+        19982,
+        54256,
+        34840,
+        561,
+        21758,
+        2822,
+        38409,
+        64527,
+        14017,
+        1009,
+        35456,
+        4248,
+        39648,
+        817,
+        2821,
+        513,
+        22019,
+        52744,
+        39361,
+        6917,
+        31376,
+        50196,
+        24078,
+        15554,
+        3092,
+        49410,
+        37600,
+        2800,
+        28170,
+        35968,
+        65443,
+        49827,
+        4111,
+        13335,
+        51972,
+        965,
+        59585,
+        13835,
+        34648,
+        62979,
+        43872,
+        64368,
+        590,
+        11784,
+        18881,
+        41569,
+        4287,
+        32263,
+        21441,
+        1884,
+        40672,
+        53600,
+        25281,
+        48649,
+        30992,
+        31759,
+        34944,
+        13068,
+        28166,
+        27668,
+        645,
+        48647,
+        30212,
+        31758,
+        22278,
+        7184,
+        48155,
+        37985,
+        64526
+      ],
+      "fp64": {
+        "12": {
+          "sample_wrong_rows": 128,
+          "sample_wrong_bits": 134,
+          "zero_input_wrong_bits": 1,
+          "zero_input_last": 0
+        },
+        "48": {
+          "sample_wrong_rows": 0,
+          "sample_wrong_bits": 0,
+          "zero_input_wrong_bits": 0,
+          "zero_input_last": 0
+        },
+        "192": {
+          "sample_wrong_rows": 0,
+          "sample_wrong_bits": 0,
+          "zero_input_wrong_bits": 0,
+          "zero_input_last": 0
+        }
+      }
+    },
+    "transformer_B": {
+      "ids": [
+        0,
+        48238,
+        48558,
+        327,
+        313,
+        35291,
+        43775,
+        61575,
+        48129,
+        20739,
+        17667,
+        59472,
+        15845,
+        43267,
+        32911,
+        1200,
+        17664,
+        37,
+        63375,
+        578,
+        32908,
+        52735,
+        3739,
+        10477,
+        16505,
+        33266,
+        32312,
+        62743,
+        31088,
+        6064,
+        21890,
+        36379,
+        8148,
+        48161,
+        50311,
+        46543,
+        7435,
+        61191,
+        34299,
+        762,
+        6640,
+        16296,
+        33235,
+        63151,
+        57494,
+        42887,
+        40169,
+        47535,
+        22287,
+        439,
+        40349,
+        6384,
+        44399,
+        33675,
+        4251,
+        44932,
+        12349,
+        48310,
+        65175,
+        3328,
+        13698,
+        58241,
+        36139,
+        251,
+        15880,
+        1192,
+        65111,
+        1191,
+        7588,
+        526,
+        36736,
+        2952,
+        43377,
+        367,
+        1180,
+        232,
+        16152,
+        57263,
+        42607,
+        4107,
+        32884,
+        50575,
+        20053,
+        8028,
+        1453,
+        48719,
+        42383,
+        1128,
+        26575,
+        40407,
+        5968,
+        50563,
+        2588,
+        7504,
+        52607,
+        489,
+        63600,
+        7636,
+        36225,
+        63671,
+        45039,
+        64407,
+        263,
+        6800,
+        12546,
+        44247,
+        2968,
+        33221,
+        15160,
+        855,
+        44835,
+        57346,
+        19776,
+        48284,
+        64791,
+        32898,
+        36811,
+        7332,
+        24471,
+        24888,
+        293,
+        48335,
+        28732,
+        32640,
+        16509,
+        4267,
+        48385,
+        41583,
+        64432
+      ],
+      "fp64": {
+        "12": {
+          "sample_wrong_rows": 128,
+          "sample_wrong_bits": 160,
+          "zero_input_wrong_bits": 2,
+          "zero_input_last": 0
+        },
+        "48": {
+          "sample_wrong_rows": 0,
+          "sample_wrong_bits": 0,
+          "zero_input_wrong_bits": 0,
+          "zero_input_last": 1
+        },
+        "192": {
+          "sample_wrong_rows": 0,
+          "sample_wrong_bits": 0,
+          "zero_input_wrong_bits": 0,
+          "zero_input_last": 1
+        }
+      }
+    }
+  }
+}
