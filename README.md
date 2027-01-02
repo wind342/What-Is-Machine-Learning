@@ -1,8 +1,10 @@
-# What Is Machine Learning?
+# What Is Machine Learning? What Is Inference?
 
 **Two papers by Mian Wang** · [Learning](What_Is_Machine_Learning.pdf) · [Inference](What_Is_Inference.pdf)
 
-Paper 25 studies how observations eliminate incompatible functions. Paper 27 asks how inference uses the function selected during training. Which answers does training determine, and what can remain open even when every answer is known?
+**Learning is subtraction.** An architecture supplies a family of functions. Observations rule out incompatible functions. Optimization selects the function the machine computes.
+
+**Inference is function composition at fixed weights.** Context supplies information the question alone lacks. A chain of thought passes each intermediate result to the next call. Two machines can agree on every answer and still use different algorithms.
 
 | Study | Reading copy | Evidence | CPU replay |
 |---|---|---|---|
