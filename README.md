@@ -1,5 +1,26 @@
 # What Is Machine Learning?
 
+**Two papers by Mian Wang** · [Learning](What_Is_Machine_Learning.pdf) · [Inference](What_Is_Inference.pdf)
+
+Training shapes the function available at each call. Inference composes those calls. Which answers does training determine, and what can remain open even when every answer is known?
+
+| Study | Reading copy | Evidence | CPU replay |
+|---|---|---|---|
+| 25 · Learning | [What Is Machine Learning?](What_Is_Machine_Learning.pdf) | [ZIP](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) · [Checksums](SHA256SUMS.txt) | [Guide](evidence/README.md) |
+| 27 · Inference | [What Is Inference?](What_Is_Inference.pdf) | [ZIP](https://github.com/wind342/What-Is-Machine-Learning/releases/download/inference-v1.0.0/What_Is_Inference_Evidence.zip) · [Checksums](INFERENCE_SHA256SUMS.txt) | [Guide](inference/README.md) |
+
+## Paper 27 · What Is Inference?
+
+A supplied history can distinguish two otherwise identical questions. A draft passes a computed result to the next call. The [three experiments](inference/README.md) separate those roles.
+
+- **Context.** With adjacent counts fixed, restoring coherent walks raises accuracy on unseen cycles from 20.60% to 89.82% in Reach2 and from 25.68% to 76.23% in a Transformer.
+- **Composition.** For Rule 30, six direct sixteen-step predictors each score 0/1,024 on held starts. Six four-step predictors, each called four times, recover the sixteenth state on all 65,536 rings.
+- **Algorithms.** Three Transformers give identical answers to all 2,304 two-table questions. Even after trying all 5,040 symbol renamings, no two readers can share a writer. [Two questions suffice to see why](inference/README.md#three-checks-worth-trying).
+
+[Paper 27 release](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/inference-v1.0.0) · [Training instructions](inference/RETRAIN.md) · [Cite both papers](#citation)
+
+## Paper 25 · What Is Machine Learning?
+
 **Mian Wang** · Paper 25 of [*What Is Machine Learning? From Functional Reachability to Scientific Discovery*](https://github.com/wind342/functional-reachability-papers)
 
 [Archived collection, edition 8 (Zenodo v3.0)](https://zenodo.org/records/25833388) · [Collection DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
@@ -68,9 +89,10 @@ From a clone with Python 3.10 or newer and NumPy installed, run
 ```sh
 python -B evidence/verify.py
 python -B supplement/verify.py
+python -B inference/verify.py
 ```
 
-Both commands run on CPU. The first checks the manuscript evidence. The second scores the follow-up records in this repository. The [evidence guide](evidence/README.md) maps every figure to the records and gives separate instructions for retraining. The v1.2.0 ZIP contains the evidence folder only. The follow-up is available in the [current repository](https://github.com/wind342/What-Is-Machine-Learning/tree/paper/supplement).
+All three commands run on CPU. The first checks Paper 25, the second checks its follow-up and the third checks Paper 27. The [evidence guide](evidence/README.md) maps every figure to the records and gives separate instructions for retraining. Each evidence ZIP contains its own folder and excludes the papers. The follow-up is available in the [current repository](https://github.com/wind342/What-Is-Machine-Learning/tree/paper/supplement).
 
 ## Citation
 
@@ -83,6 +105,18 @@ Both commands run on CPU. The first checks the manuscript evidence. The second s
   year   = {2026},
   note   = {Standalone reading edition v1.2.1. Paper 25 of {What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
   url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/v1.2.1/What_Is_Machine_Learning.pdf}
+}
+```
+
+[Paper 27 reading edition and evidence](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/inference-v1.0.0)
+
+```bibtex
+@unpublished{wang2027inference,
+  author = {Wang, Mian},
+  title  = {What Is Inference?},
+  year   = {2027},
+  note   = {Paper 27, reading copy v5, evidence v1.0.0},
+  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/inference-v1.0.0/What_Is_Inference.pdf}
 }
 ```
 

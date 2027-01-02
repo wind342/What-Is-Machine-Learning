@@ -3,3 +3,4 @@ __pycache__/
 evidence/output/
 *.pt
 supplement/output/
+inference/output/

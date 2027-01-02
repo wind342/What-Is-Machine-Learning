@@ -1,0 +1,18 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Ti",
+  "torch": "2.13.0+cu132",
+  "weights": {
+    "reach2_101_full_direct": "37c23ce5ace1f36c2450850ddc233609365a6a4db167d2ab096643c83d784bd2",
+    "transformer_101_full_direct": "6d7da1deadcf901657cb17272b7c0ab54b0c66ae2024430515501c80c41056eb",
+    "reach2_102_full_direct": "5e52c30908eb9c53d5f753e42d136a692f055ee533f2913696ef67d0c38a48ce",
+    "transformer_102_full_direct": "eb6ecb868a552a38d803a72934ab719888e133cfcc971878536b0e8899d8661f",
+    "reach2_103_full_direct": "f446fb2dd2be892d33f4018db580965e35ba1f1715bcabf1279a688f656871b6",
+    "transformer_103_full_direct": "db67c9cfa6ef7480429dff27b2e6ba54c7c60e74230ed88c9499a630ff4fab81",
+    "reach2_101_C": "583977a8c5764facc63a00d80b91faf5ef58f309adbaea34cc446b7f1f0a896f",
+    "transformer_101_C": "4fa93bb0cdd21ae526273bfdada2a9f40432fd029aa52fb07507629a2f6c6c49",
+    "reach2_102_C": "f72fd0b1990c0856d361f67a76d889f6426beec760973e43d652eb32f47953c7",
+    "transformer_102_C": "b9e7c4b44b33c7b345601732c40d43662de6b032d4289e8556dbb99b4880cbac",
+    "reach2_103_C": "2a09d0b0321daf4c7afd0c0ae3c96b818dfd66de20fbced4be9f4ffb421352f2",
+    "transformer_103_C": "4ac7217771c95feb7b8e32eba449d04726a8732768d20d3b813a9c1f558b5047"
+  }
+}

@@ -28,3 +28,11 @@ references:
     version: "3.0"
     doi: "10.5281/zenodo.25833388"
     url: "https://zenodo.org/records/25833388"
+  - type: unpublished
+    title: "What Is Inference?"
+    authors:
+      - family-names: Wang
+        given-names: Mian
+    year: 2027
+    url: "https://github.com/wind342/What-Is-Machine-Learning/blob/inference-v1.0.0/What_Is_Inference.pdf"
+    notes: "Paper 27, reading copy v5, evidence v1.0.0."
