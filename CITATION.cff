@@ -14,8 +14,8 @@ preferred-citation:
     - family-names: Wang
       given-names: Mian
   year: 2026
-  url: "https://github.com/wind342/What-Is-Machine-Learning/blob/v1.2.1/What_Is_Machine_Learning.pdf"
-  notes: "Standalone reading edition v1.2.1. Paper 25 of What Is Machine Learning? From Functional Reachability to Scientific Discovery."
+  url: "https://github.com/wind342/What-Is-Machine-Learning/blob/v1.2.2/What_Is_Machine_Learning.pdf"
+  notes: "Standalone reading edition v1.2.2. Paper 25 of What Is Machine Learning? From Functional Reachability to Scientific Discovery."
 references:
   - type: book
     title: "What Is Machine Learning? From Functional Reachability to Scientific Discovery"
@@ -34,5 +34,5 @@ references:
       - family-names: Wang
         given-names: Mian
     year: 2027
-    url: "https://github.com/wind342/What-Is-Machine-Learning/blob/inference-v1.0.0/What_Is_Inference.pdf"
-    notes: "Paper 27, reading copy v5, evidence v1.0.0."
+    url: "https://github.com/wind342/What-Is-Machine-Learning/blob/inference-v1.0.1/What_Is_Inference.pdf"
+    notes: "Paper 27, reading copy v8, evidence v1.0.0."

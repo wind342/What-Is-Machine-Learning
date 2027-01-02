@@ -2,7 +2,7 @@
 
 **Two papers by Mian Wang** · [Learning](What_Is_Machine_Learning.pdf) · [Inference](What_Is_Inference.pdf)
 
-Training shapes the function available at each call. Inference composes those calls. Which answers does training determine, and what can remain open even when every answer is known?
+Paper 25 studies how observations eliminate incompatible functions. Paper 27 asks how inference uses the function selected during training. Which answers does training determine, and what can remain open even when every answer is known?
 
 | Study | Reading copy | Evidence | CPU replay |
 |---|---|---|---|
@@ -17,7 +17,7 @@ A supplied history can distinguish two otherwise identical questions. A draft pa
 - **Composition.** For Rule 30, six direct sixteen-step predictors each score 0/1,024 on held starts. Six four-step predictors, each called four times, recover the sixteenth state on all 65,536 rings.
 - **Algorithms.** Three Transformers give identical answers to all 2,304 two-table questions. Even after trying all 5,040 symbol renamings, no two readers can share a writer. [Two questions suffice to see why](inference/README.md#three-checks-worth-trying).
 
-[Paper 27 release](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/inference-v1.0.0) · [Training instructions](inference/RETRAIN.md) · [Cite both papers](#citation)
+[Paper 27 release](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/inference-v1.0.1) · [Training instructions](inference/RETRAIN.md) · [Cite both papers](#citation)
 
 ## Paper 25 · What Is Machine Learning?
 
@@ -96,38 +96,38 @@ All three commands run on CPU. The first checks Paper 25, the second checks its 
 
 ## Citation
 
-[GitHub citation metadata](CITATION.cff) · [Reading edition v1.2.1](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/v1.2.1)
+[GitHub citation metadata](CITATION.cff) · [Reading edition v1.2.2](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/v1.2.2)
 
 ```bibtex
 @unpublished{wang2026what_paper25,
   author = {Wang, Mian},
   title  = {What Is Machine Learning?},
   year   = {2026},
-  note   = {Standalone reading edition v1.2.1. Paper 25 of {What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
-  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/v1.2.1/What_Is_Machine_Learning.pdf}
+  note   = {Standalone reading edition v1.2.2. Paper 25 of {What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
+  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/v1.2.2/What_Is_Machine_Learning.pdf}
 }
 ```
 
-[Paper 27 reading edition and evidence](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/inference-v1.0.0)
+[Paper 27 reading edition](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/inference-v1.0.1)
 
 ```bibtex
 @unpublished{wang2027inference,
   author = {Wang, Mian},
   title  = {What Is Inference?},
   year   = {2027},
-  note   = {Paper 27, reading copy v5, evidence v1.0.0},
-  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/inference-v1.0.0/What_Is_Inference.pdf}
+  note   = {Paper 27, reading copy v8, evidence v1.0.0},
+  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/inference-v1.0.1/What_Is_Inference.pdf}
 }
 ```
 
 ### Collected edition
 
-The current GitHub collection is edition 11. The Zenodo record below preserves edition 8.
+The current GitHub collection is edition 12. The Zenodo record below preserves edition 8.
 
 Mian Wang (2026). [*What Is Machine Learning? From Functional Reachability to Scientific Discovery*](https://zenodo.org/records/25833388). Zenodo, v3.0. [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388).
 
-[Paper 25 in the collection](https://github.com/wind342/functional-reachability-papers/blob/papers/papers/25_What_Is_Machine_Learning.pdf) spans pages 254–270 of the [combined PDF](https://github.com/wind342/functional-reachability-papers/blob/papers/Functional_Reachability_25_Papers.pdf). The author’s retrospective note follows on page 271.
+[Paper 25 in the collection](https://github.com/wind342/functional-reachability-papers/blob/papers/papers/25_What_Is_Machine_Learning.pdf) spans pages 254–270 of the [combined PDF](https://github.com/wind342/functional-reachability-papers/blob/papers/Functional_Reachability_25_Papers.pdf). The author’s retrospective note follows on page 271. [Paper 27](https://github.com/wind342/functional-reachability-papers/blob/papers/papers/27_What_Is_Inference.pdf) follows on pages 272–282.
 
 ## Licensing
 
-[MIT](LICENSE) covers the original code. The manuscript and original figures are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+[MIT](LICENSE) covers the original code. Both manuscripts and their original figures are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
