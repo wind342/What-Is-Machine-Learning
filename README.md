@@ -74,21 +74,21 @@ Both commands run on CPU. The first checks the manuscript evidence. The second s
 
 ## Citation
 
-[GitHub citation metadata](CITATION.cff) · [Reading edition v1.2.0](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/v1.2.0)
+[GitHub citation metadata](CITATION.cff) · [Reading edition v1.2.1](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/v1.2.1)
 
 ```bibtex
 @unpublished{wang2026what_paper25,
   author = {Wang, Mian},
   title  = {What Is Machine Learning?},
   year   = {2026},
-  note   = {Standalone reading edition v1.2.0. Paper 25 of {What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
-  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/v1.2.0/What_Is_Machine_Learning.pdf}
+  note   = {Standalone reading edition v1.2.1. Paper 25 of {What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
+  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/v1.2.1/What_Is_Machine_Learning.pdf}
 }
 ```
 
 ### Collected edition
 
-The current GitHub collection is edition 10. The Zenodo record below preserves edition 8.
+The current GitHub collection is edition 11. The Zenodo record below preserves edition 8.
 
 Mian Wang (2026). [*What Is Machine Learning? From Functional Reachability to Scientific Discovery*](https://zenodo.org/records/25833388). Zenodo, v3.0. [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388).
 
