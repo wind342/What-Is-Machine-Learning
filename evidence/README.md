@@ -1,6 +1,6 @@
 # Evidence for What Is Machine Learning?
 
-This package contains the experimental code, recorded predictions and result tables for the 14-page reading edition of Paper 25. All tasks use generated binary functions or permutations. No external datasets or network requests are needed to score the records.
+This package contains the experimental code, recorded predictions and result tables for the 15-page reading edition of Paper 25. The controlled tasks use binary functions or permutations. The language measurements use WikiText-103 raw v1. No external datasets or network requests are needed to score the records.
 
 ## Check the archived results on CPU
 
@@ -11,7 +11,7 @@ python -m pip install numpy
 python -B verify.py
 ```
 
-[verify.py](verify.py) first checks the [file digests](SHA256SUMS.txt). It evaluates saved sign weights, compares compatible functions, recounts matched answers and directed switches, scores the held permutation tasks and expands the recorded next-token outputs. It never trains a model. The finite-family scans and GPU predictions are inputs to this replay. Regenerating the scans or the capacity witnesses requires the experiment scripts below.
+[verify.py](verify.py) first checks the [file digests](SHA256SUMS.txt). It evaluates saved sign weights, compares compatible functions, recounts matched answers and directed switches, scores the held permutation tasks and expands the recorded next-token outputs. It also checks the transport certificates, composition counts and per-seed language statistics. It never trains a model. The language replay uses recorded results and excludes the corpus and model weights. The finite-family scans and GPU predictions are inputs to this replay. Regenerating the scans or the capacity witnesses requires the experiment scripts below.
 
 ## Find a result
 
@@ -19,9 +19,11 @@ python -B verify.py
 |---|---|---|
 | Figures 1–2, pp. 3–4 | What does a ninth label decide? | [Enumeration and fitting](experiments/functional_elimination_v1/README.md) · [257 tasks and outcomes](records/functional_elimination_v1/results.json) |
 | Figure 3, p. 5 | What changes with twenty surviving functions in each arm? | [Matched design](experiments/target_determination_v1/README.md) · [Before](records/target_determination_v1/before.csv) · [After](records/target_determination_v1/after.csv) |
-| Figure 4, p. 6 and Table 1, p. 9 | Does an implication transfer across architectures? | [Protocol](experiments/constraint_transfer_v1/README.md) · [Complete census](records/constraint_transfer_v1/census.json) · [Fit counts](records/constraint_transfer_v1/results.json) · [Capacity](records/constraint_transfer_v1/capacity.csv) |
+| Figure 4, p. 6 and Table 1, p. 10 | Does an implication transfer across architectures? | [Protocol](experiments/constraint_transfer_v1/README.md) · [Complete census](records/constraint_transfer_v1/census.json) · [Fit counts](records/constraint_transfer_v1/results.json) · [Capacity](records/constraint_transfer_v1/capacity.csv) |
 | Figure 5, pp. 7–8 | How does the attention advantage change with distinguishing examples? | [Three initializations](experiments/indirect_composition_multiseed_v1/README.md) · [Paired counts](experiments/indirect_composition_multiseed_v1/paired.csv) · [Predictions](records/indirect_composition_multiseed_v1/) |
-| Figure 6 and Table 2, pp. 10–11 | Which equations give the complete generated strings? | [Paired analysis](experiments/next_token_law_v1/REACH2.md) · [All 42 decision tables](records/laws/) · [Equations](experiments/next_token_law_v1/reach2/shared_equations.csv) |
+| Section 6.4, p. 9 | Which functions does a dynamic read add? | [All 256 tables](transport/experiments/attention_family_v1/tables.csv) · [Uniform construction](transport/experiments/attention_family_v1/original.py) |
+| Sections 6.5 and 7.3, pp. 9–10 | Which history does Reach3 read? | [Replay guide](transport/README.md) · [Per-seed results](transport/experiments/wikitext103_reach3_v1/endpoints.csv) · [Edits](transport/experiments/wikitext103_reach3_v1/interventions.csv) |
+| Figure 6 and Table 2, pp. 11–12 | Which equations give the complete generated strings? | [Paired analysis](experiments/next_token_law_v1/REACH2.md) · [All 42 decision tables](records/laws/) · [Equations](experiments/next_token_law_v1/reach2/shared_equations.csv) |
 
 The original ninth-label experiment used the example and a separate sample of 256 sets. Table 1 uses a new paired replay on all 257 sign sets and 128 PFH sets. The directed-switch denominator counts pairs in which both fits succeeded. In Figure 5, the 0.17 percentage point gap occurs at 25% distinguishing rows. The gap at 100% is 0.21 points.
 

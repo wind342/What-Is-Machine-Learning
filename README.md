@@ -2,9 +2,9 @@
 
 **Mian Wang** · Paper 25 of [*What Is Machine Learning? From Functional Reachability to Scientific Discovery*](https://github.com/wind342/functional-reachability-papers)
 
-[Collection on Zenodo (v3.0)](https://zenodo.org/records/25833388) · [Collection DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
+[Archived collection, edition 8 (Zenodo v3.0)](https://zenodo.org/records/25833388) · [Collection DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388)
 
-[Read the paper (PDF)](What_Is_Machine_Learning.pdf) · [Download the evidence (ZIP)](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.0.1/What_Is_Machine_Learning_Evidence.zip) · [Browse the evidence](evidence/README.md) · [Checksums](SHA256SUMS.txt) · [Cite](#citation)
+[Read the paper (PDF)](What_Is_Machine_Learning.pdf) · [Download the evidence (ZIP)](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.1.0/What_Is_Machine_Learning_Evidence.zip) · [Browse the evidence](evidence/README.md) · [Checksums](SHA256SUMS.txt) · [Cite](#citation)
 
 > Machine learning is the process by which experience constrains the functions an architecture can realize and optimization changes which function the machine computes.
 
@@ -23,6 +23,14 @@ Give three learners the same six labels. Withhold the answer at `1010`. In this 
 | Reach2 | 1,024 | 0 or 1 | 1 | 16 / 16 |
 
 All sixteen Reach2 fits gave the same answer. Exactly half the compatible Reach2 functions give the other answer. [Inspect the eleven rows in Figure 4](evidence/records/figure4.csv) or [explore all 1,696 disagreements](evidence/experiments/constraint_transfer_v1/opposite.csv).
+
+## When does a dynamic read change what a network can compute?
+
+With one nonlinear unit, a fixed read admits **230** of the 256 binary decision tables. A query-dependent read admits **238**. With two units both admit all 256. In the larger two-table networks, explicitly constructed uniform reads solved both orders on every archived input.
+
+On WikiText-103, a single learned read reduced mean test bits per byte from **1.7665** (Reach2) to **1.5723** (Reach3). Reusing cached keys and values and recomputing them gave logits within 0.000027 on the checked continuation.
+
+[Function certificates](evidence/transport/experiments/attention_family_v1/tables.csv) · [Reach3 results](evidence/transport/experiments/wikitext103_reach3_v1/endpoints.csv) · [Replay scope](evidence/transport/README.md)
 
 ## What rule did the machine learn?
 
@@ -47,27 +55,29 @@ python -B evidence/verify.py
 python -B supplement/verify.py
 ```
 
-Both commands run on CPU. The first checks the manuscript evidence. The second scores the follow-up records in this repository. The [evidence guide](evidence/README.md) maps every figure to the records and gives separate instructions for retraining. The v1.0.1 ZIP contains the evidence folder only. The follow-up is available in the [current repository](https://github.com/wind342/What-Is-Machine-Learning/tree/paper/supplement).
+Both commands run on CPU. The first checks the manuscript evidence. The second scores the follow-up records in this repository. The [evidence guide](evidence/README.md) maps every figure to the records and gives separate instructions for retraining. The v1.1.0 ZIP contains the evidence folder only. The follow-up is available in the [current repository](https://github.com/wind342/What-Is-Machine-Learning/tree/paper/supplement).
 
 ## Citation
 
-[GitHub citation metadata](CITATION.cff) · [Reading edition v1.0.1](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/v1.0.1)
+[GitHub citation metadata](CITATION.cff) · [Reading edition v1.1.0](https://github.com/wind342/What-Is-Machine-Learning/releases/tag/v1.1.0)
 
 ```bibtex
 @unpublished{wang2026what_paper25,
   author = {Wang, Mian},
   title  = {What Is Machine Learning?},
   year   = {2026},
-  note   = {Standalone reading edition v1.0.1. Paper 25 of {What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
-  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/v1.0.1/What_Is_Machine_Learning.pdf}
+  note   = {Standalone reading edition v1.1.0. Paper 25 of {What Is Machine Learning? From Functional Reachability to Scientific Discovery}},
+  url    = {https://github.com/wind342/What-Is-Machine-Learning/blob/v1.1.0/What_Is_Machine_Learning.pdf}
 }
 ```
 
 ### Collected edition
 
+The current GitHub collection is edition 9. The Zenodo record below preserves edition 8.
+
 Mian Wang (2026). [*What Is Machine Learning? From Functional Reachability to Scientific Discovery*](https://zenodo.org/records/25833388). Zenodo, v3.0. [DOI 10.5281/zenodo.25833388](https://doi.org/10.5281/zenodo.25833388).
 
-[Paper 25 in the collection](https://github.com/wind342/functional-reachability-papers/blob/papers/papers/25_What_Is_Machine_Learning.pdf) spans pages 254–267 of the [combined PDF](https://github.com/wind342/functional-reachability-papers/blob/papers/Functional_Reachability_25_Papers.pdf). The author’s retrospective note follows on page 268.
+[Paper 25 in the collection](https://github.com/wind342/functional-reachability-papers/blob/papers/papers/25_What_Is_Machine_Learning.pdf) spans pages 254–268 of the [combined PDF](https://github.com/wind342/functional-reachability-papers/blob/papers/Functional_Reachability_25_Papers.pdf). The author’s retrospective note follows on page 269.
 
 ## Licensing
 

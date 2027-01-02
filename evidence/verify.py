@@ -194,4 +194,6 @@ if __name__=='__main__':
     finite()
     attention()
     laws()
+    import subprocess
+    subprocess.run([sys.executable, "-B", str(ROOT/"transport"/"supplement.py")], check=True)
     print('All checks passed.')
