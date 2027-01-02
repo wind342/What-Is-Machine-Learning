@@ -1,6 +1,6 @@
 # Evidence for What Is Machine Learning?
 
-This package contains the experimental code, recorded predictions and result tables for the 15-page reading edition of Paper 25. The controlled tasks use binary functions or permutations. The language measurements use WikiText-103 raw v1. No external datasets or network requests are needed to score the records.
+This package contains the experimental code, recorded predictions and result tables for the 17-page reading edition of Paper 25. The controlled tasks use binary functions or permutations. The language measurements use WikiText-103 raw v1. No external datasets or network requests are needed to score the records.
 
 ## Check the archived results on CPU
 
@@ -24,6 +24,11 @@ python -B verify.py
 | Section 6.4, p. 9 | Which functions does a dynamic read add? | [All 256 tables](transport/experiments/attention_family_v1/tables.csv) · [Uniform construction](transport/experiments/attention_family_v1/original.py) |
 | Sections 6.5 and 7.3, pp. 9–10 | Which history does Reach3 read? | [Replay guide](transport/README.md) · [Per-seed results](transport/experiments/wikitext103_reach3_v1/endpoints.csv) · [Edits](transport/experiments/wikitext103_reach3_v1/interventions.csv) |
 | Figure 6 and Table 2, pp. 11–12 | Which equations give the complete generated strings? | [Paired analysis](experiments/next_token_law_v1/REACH2.md) · [All 42 decision tables](records/laws/) · [Equations](experiments/next_token_law_v1/reach2/shared_equations.csv) |
+| Sections 8.2–8.3 and Table 3, pp. 12–13 | Does the comparison enter the computation? | [Path integrals](internal/experiments/token_law_paths_v1/inspect_paths.py) · [First-symbol interventions](internal/experiments/token_law_paths_v1/first_symbol.csv) · [All sixteen outputs](internal/experiments/token_law_paths_v1/cuts.csv) |
+
+## Check the internal response
+
+The CPU verifier evaluates all eight sets of equations against the recorded strings and checks the intervention counts. To repeat the hidden-state interventions using the frozen networks, extract the [v1.2.0 release ZIP](https://github.com/wind342/What-Is-Machine-Learning/releases/download/v1.2.0/What_Is_Machine_Learning_Evidence.zip) and follow the [GPU instructions](internal/README.md). The Git checkout contains the code and small records.
 
 The original ninth-label experiment used the example and a separate sample of 256 sets. Table 1 uses a new paired replay on all 257 sign sets and 128 PFH sets. The directed-switch denominator counts pairs in which both fits succeeded. In Figure 5, the 0.17 percentage point gap occurs at 25% distinguishing rows. The gap at 100% is 0.21 points.
 
@@ -44,4 +49,4 @@ Use a fresh copy and start in this directory. Reruns create a separate `output/`
 3. Run the [permutation task](experiments/indirect_composition_v1/README.md), [sweep](experiments/indirect_composition_v2/README.md) and [three-seed extension](experiments/indirect_composition_multiseed_v1/README.md) in sequence. The optional extra training branch is excluded from Figure 5.
 4. Use the commands in [the paired next-token study](experiments/next_token_law_v1/REACH2.md) for both architectures. For the per-stage Transformer polynomial tables, run [analyse.py](experiments/next_token_law_v1/analyse.py) once for each Transformer output folder as well.
 
-This release includes the [Reach2 implementation](experiments/ode1_reach2_v1/reach2.py) and [Transformer implementation](experiments/grokking_relational_overlap_v1/model.py) used by the scripts. The study protocols refer to this directory as the working root. Neural checkpoints and optimizer states are omitted. The independent cost comparison in Section 7 is an analytic calculation. This archive contains no deployment cost measurements.
+This release includes the [Reach2 implementation](experiments/ode1_reach2_v1/reach2.py) and [Transformer implementation](experiments/grokking_relational_overlap_v1/model.py) used by the scripts. The study protocols refer to this directory as the working root. The release ZIP includes the twelve frozen next-token checkpoints under internal/output for the new interventions. Optimizer states and language corpus weights are omitted. The independent cost comparison in Section 7 is an analytic calculation. This archive contains no deployment cost measurements.

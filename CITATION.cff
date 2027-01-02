@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the manuscript for the findings and the repository for the code and recorded predictions."
 title: "What Is Machine Learning? Experimental evidence and replay code"
 type: software
+version: "1.2.0"
 authors:
   - family-names: Wang
     given-names: Mian
@@ -13,8 +14,8 @@ preferred-citation:
     - family-names: Wang
       given-names: Mian
   year: 2026
-  url: "https://github.com/wind342/What-Is-Machine-Learning/blob/v1.1.0/What_Is_Machine_Learning.pdf"
-  notes: "Standalone reading edition v1.1.0. Paper 25 of What Is Machine Learning? From Functional Reachability to Scientific Discovery."
+  url: "https://github.com/wind342/What-Is-Machine-Learning/blob/v1.2.0/What_Is_Machine_Learning.pdf"
+  notes: "Standalone reading edition v1.2.0. Paper 25 of What Is Machine Learning? From Functional Reachability to Scientific Discovery."
 references:
   - type: book
     title: "What Is Machine Learning? From Functional Reachability to Scientific Discovery"

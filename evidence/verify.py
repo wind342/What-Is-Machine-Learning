@@ -184,6 +184,40 @@ def laws():
     print('Figure 6: validated all 42 tables and re-extracted the shared equations.')
 
 
+def internal():
+    root = ROOT/'internal'/'experiments'/'token_law_paths_v1'
+    eq = metadata(root/'equations.json')
+    assert len(eq) == 8
+    x = (np.arange(65536)[:, None] >> np.arange(16)) & 1
+    for case, item in eq.items():
+        arch, key = case.split('_', 1)
+        archived = load(R/'laws'/f'{arch}_expanded.npz')[key]
+        out = []
+        for rule in item['rules']:
+            idx = x[:, rule['columns']] @ (1 << np.arange(len(rule['columns'])))
+            table = np.array([rule['table'][str(j)] for j in range(len(rule['table']))])
+            out.append(table[idx])
+        actual = np.stack(out, axis=1).astype('u1')
+        assert np.array_equal(archived, actual)
+        assert hashlib.sha256(actual.tobytes()).hexdigest() == item['digest']
+    data = rows(root/'first_symbol.csv')
+    assert len(data) == 12
+    for case, removed in [('reach2_B_101',32670),('reach2_B_202',29139),
+                          ('transformer_B_101',32824),('transformer_B_202',33894)]:
+        cuts = {r['cut']:r for r in data if r['case']==case}
+        early, late = ('projection','separator2') if case.startswith('reach2') else ('attention1','block1')
+        assert int(cuts[early]['reverse']) == 65536
+        assert int(cuts[late]['reverse_opposite']) == int(cuts[late]['retain']) == 65536
+        assert int(cuts[late]['remove']) == removed
+        for row in cuts.values():
+            for k in ('remove','retain','reverse'):
+                assert sum(int(row[k+s]) for s in ('','_opposite','_invalid')) == int(row['total']) == 65536
+        group = [r for r in rows(root/'cuts.csv') if r['case']==case and r['cut'] in ('pfh5','ffn2')]
+        assert len(group)==16 and sum(int(r['keep']) for r in group)==8192
+        assert 48.67 <= round(100*sum(int(r['remove']) for r in group)/8192,2) <= 52.33
+    print('8,388,608 decisions match. Table 3 and sixteen-output intervention records checked.')
+
+
 if __name__=='__main__':
     if not __debug__:
         raise SystemExit('Run Python without -O to enable assertions.')
@@ -194,6 +228,7 @@ if __name__=='__main__':
     finite()
     attention()
     laws()
+    internal()
     import subprocess
     subprocess.run([sys.executable, "-B", str(ROOT/"transport"/"supplement.py")], check=True)
     print('All checks passed.')

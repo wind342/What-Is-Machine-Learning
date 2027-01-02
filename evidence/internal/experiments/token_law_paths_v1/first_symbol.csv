@@ -1,0 +1,13 @@
+case,cut,total,remove,remove_opposite,remove_invalid,retain,retain_opposite,retain_invalid,reverse,reverse_opposite,reverse_invalid
+reach2_B_101,projection,65536,65536,0,0,32768,32768,0,65536,0,0
+reach2_B_101,separator1,65536,65536,0,0,65536,0,0,65498,38,0
+reach2_B_101,separator2,65536,32670,32866,0,65536,0,0,0,65536,0
+reach2_B_202,projection,65536,65536,0,0,32768,32768,0,65536,0,0
+reach2_B_202,separator1,65536,65536,0,0,65536,0,0,65536,0,0
+reach2_B_202,separator2,65536,29139,36397,0,65536,0,0,0,65536,0
+transformer_B_101,attention1,65536,65536,0,0,32768,32768,0,65536,0,0
+transformer_B_101,block1,65536,32824,32712,0,65536,0,0,0,65536,0
+transformer_B_101,attention2,65536,33002,32534,0,65536,0,0,0,65536,0
+transformer_B_202,attention1,65536,65536,0,0,30753,34783,0,65536,0,0
+transformer_B_202,block1,65536,33894,31642,0,65536,0,0,0,65536,0
+transformer_B_202,attention2,65536,36209,29327,0,65536,0,0,0,65536,0
